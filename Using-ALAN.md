@@ -17,7 +17,7 @@ An animation is made of actions, which are made of items, that can have differen
 The following line is written in Python, but the content of the string is written in ALAN and represents a small animation:  
   
 
-	animationScript = "1f / meshPosition[0] + 0.1, t; yRotation + 18, t; 10f"  
+	animationScript = "1f / meshPositionX + 0.1, t; yRotation + 9, t; 10f"  
 	
 ![Wonderfully spinnin'](https://raw.githubusercontent.com/Forfunckle/images/master/ezgif-1-291f3a9474a8.gif)
 > The frames for this gif have been rendered using that line of code
