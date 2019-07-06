@@ -1,4 +1,4 @@
 Welcome to the rendeer wiki!
 
 Navigate to different pages:
-- [Using ALAN]()
+- [Using ALAN](https://github.com/Forfunckle/rendeer/wiki/Using-ALAN)
