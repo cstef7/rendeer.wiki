@@ -10,7 +10,7 @@ All the ALAN code is stored inside a variable called `animationScript`, which ca
 ## Structure
 An animation is made of actions, which are made of items, that can have different attributes. They are explained in the following illustrations: <br>
 
-![Structure of ALAN](https://raw.githubusercontent.com/Forfunckle/images/master/all%20structures.png)
+![Structure of ALAN](https://raw.githubusercontent.com/cstef7/images/master/all%20structures.png)
 
 ## Getting started  
   
@@ -19,7 +19,7 @@ The following line is written in Python, but the content of the string is writte
 
 	animationScript = "1f / meshPositionX + 0.1, t; yRotation + 9, t; 10f"  
 	
-![Wonderfully spinnin'](https://raw.githubusercontent.com/Forfunckle/images/master/ezgif-1-291f3a9474a8.gif)
+![Wonderfully spinnin'](https://raw.githubusercontent.com/cstef7/images/master/ezgif-1-291f3a9474a8.gif)
 > The frames for this gif have been rendered using that line of code
   
 Let's break it down:  
@@ -67,15 +67,15 @@ There are currently 2 types of actions items:
  ## Operation attributes
 Operation items can have multiple attributes. These are:
 * operation - the change in value. The structure is like this: <br>
-![Operation Item Structure](https://raw.githubusercontent.com/Forfunckle/images/master/operation_struct.png)
+![Operation Item Structure](https://raw.githubusercontent.com/cstef7/images/master/operation_struct.png)
   * some examples: `x + 2`, `meshPosition[0] - 0.65`, `imageResolution = 2.5`
 * the repetition mode - can either be `t` or `s` (for `times` and `steps`) <br>
 
-![Repetition Modes](https://raw.githubusercontent.com/Forfunckle/images/master/repeat%20modes.png)
+![Repetition Modes](https://raw.githubusercontent.com/cstef7/images/master/repeat%20modes.png)
 
 * the interpolation specifier: can either be `l` or `b`. Using `i = l` will create a linear transition for the operation, while `i = b0` or `i = b1` or `i = b2` will use a bezier curve for a nice, smooth transition. Notice the number after the letter `b`: it specifies which bezier curve you are using. Here is a list of the currently available interpolation modes: <br>
 
-![Interpolation Modes](https://raw.githubusercontent.com/Forfunckle/images/master/interpolation.png)
+![Interpolation Modes](https://raw.githubusercontent.com/cstef7/images/master/interpolation.png)
 ## Operators  
   
 The operation item can have one of the following operators:  
@@ -108,7 +108,7 @@ curves = [[[0, 0], [0, 0.5], [0.5, 1], [1, 1]],
 ### Adding curves
 This is the structure of an element of the `curves` variable: <br>
 
-![Bezier curve](https://raw.githubusercontent.com/Forfunckle/images/master/curve.png)
+![Bezier curve](https://raw.githubusercontent.com/cstef7/images/master/curve.png)
 
 As stated in the comment, you can extend the variable by simply adding a new element. The first and last coordinates are the start and the end of the curve and should **not** be changed. Instead, change the coordinates of the control points in order to have a smooth transition.
 
